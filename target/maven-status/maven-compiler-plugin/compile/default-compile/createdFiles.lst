@@ -1,0 +1,5 @@
+com/ejemplo/config/JPAConfig.class
+com/ejemplo/modelo/Empleado.class
+com/ejemplo/servicio/EmpleadoService.class
+com/ejemplo/vista/EmpleadoBean.class
+com/ejemplo/repositorio/EmpleadoRepository.class
